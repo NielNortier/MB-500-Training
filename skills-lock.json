@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "power-apps-code-app-scaffold": {
+      "source": "github/awesome-copilot",
+      "commit": "2824beb742e016ff49afa323849982ffadecbf67",
+      "sourceType": "github",
+      "skillPath": "skills/power-apps-code-app-scaffold/SKILL.md",
+      "computedHash": "ce9cfe1ca742809eacc6c988606604c0947dfeb8f08d0d5028ff94dd0f8575ac"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AxEnum xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>KMMinePit</Name>
+	<Label>@KMLabelFile:KMlbl21</Label>
+	<UseEnumValue>No</UseEnumValue>
+	<EnumValues>
+		<AxEnumValue>
+			<Name>Doornrivier</Name>
+			<Label>@KMLabelFile:KMlbl05</Label>
+		</AxEnumValue>
+		<AxEnumValue>
+			<Name>Swartkop</Name>
+			<Label>@KMLabelFile:KMlbl06</Label>
+			<Value>1</Value>
+		</AxEnumValue>
+		<AxEnumValue>
+			<Name>Vaalbank</Name>
+			<Label>@KMLabelFile:KMlbl07</Label>
+			<Value>2</Value>
+		</AxEnumValue>
+	</EnumValues>
+	<IsExtensible>true</IsExtensible>
+</AxEnum>

@@ -1,0 +1,197 @@
+{
+  "main": {
+    "id": "e2a5f27e6e533f85",
+    "type": "split",
+    "children": [
+      {
+        "id": "4f4e7f0a010e3a57",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c9c7ee75c7157633",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MB-500 Master Index.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MB-500 Master Index"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a7bd64fbc1f69d11",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee96063f64f5c5fa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7de7c35cb19299cc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "bbb12cd198968d7f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f04add440de68b68",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "e3bedf9e80dbd5d9",
+    "type": "split",
+    "children": [
+      {
+        "id": "9fe229f606c93416",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "17b27b42e572ca1a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "MB-500 M01 Architecture and Ecosystem.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for MB-500 M01 Architecture and Ecosystem"
+            }
+          },
+          {
+            "id": "95ce762a4fb53d20",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "MB-500 M01 Architecture and Ecosystem.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from MB-500 M01 Architecture and Ecosystem"
+            }
+          },
+          {
+            "id": "1f7b153d8274629e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "bc67d614b91e7703",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bf56594f832ebae4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "MB-500 M01 Architecture and Ecosystem.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of MB-500 M01 Architecture and Ecosystem"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c9c7ee75c7157633",
+  "lastOpenFiles": [
+    "Slides/MB-500 Seminar 01 The Terrain.pdf",
+    "Slides",
+    "New folder",
+    "MB-500 M02 ALM and Environment Management.md",
+    "MB-500 M01 Architecture and Ecosystem.md",
+    "MB-500 Master Index.md"
+  ]
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AxEdt xmlns:i="http://www.w3.org/2001/XMLSchema-instance" xmlns=""
+	i:type="AxEdtString">
+	<Name>KMTruckId</Name>
+	<Extends>Num</Extends>
+	<HelpText>@KMLabelFile:KMlbl11</HelpText>
+	<Label>@KMLabelFile:KMlbl08</Label>
+	<ReferenceTable>KMHaulTruck</ReferenceTable>
+	<ArrayElements />
+	<Relations />
+	<TableReferences>
+		<AxEdtTableReference>
+			<RelatedField>TruckId</RelatedField>
+			<Table>KMHaulTruck</Table>
+		</AxEdtTableReference>
+	</TableReferences>
+</AxEdt>

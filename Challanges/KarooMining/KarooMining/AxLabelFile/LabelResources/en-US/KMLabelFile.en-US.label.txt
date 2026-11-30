@@ -1,0 +1,48 @@
+﻿KMlbl01=High
+ ;High ore grade
+KMlbl02=Medium
+ ;Medium ore grade
+KMlbl03=Low
+ ;Low ore grade
+KMlbl04=Waste
+ ;Waste rock, no recoverable ore
+KMlbl05=Doornrivier
+ ;Doornrivier mine pit
+KMlbl06=Swartkop
+ ;Swartkop mine pit
+KMlbl07=Vaalbank
+ ;Vaalbank mine pit
+KMlbl08=Truck ID
+ ;Label for EDT KMTruckId
+KMlbl09=Load tonnes
+ ;Label for EDT KMLoadTonnes
+KMlbl10=Load ID
+ ;Label for EDT KMLoadId
+KMlbl11=Unique identifier of a haul truck in the Karoo fleet.
+ ;Help text for EDT KMTruckId
+KMlbl12=Haul trucks
+ ;Label for table KMHaulTruck
+KMlbl13=Unique identifier of an ore load that leaves a pit.
+ ;Help text for EDT KMLoadId
+KMlbl14=Weight of the ore load, in metric tonnes.
+ ;Help text for EDT KMLoadTonnes
+KMlbl15=Load date
+ ;Label for EDT KMLoadDate
+KMlbl16=Date the ore load left the pit.
+ ;Help text for EDT KMLoadDate
+KMlbl17=Capacity (tonnes)
+ ;Label for EDT KMCapacityTonnes
+KMlbl18=Maximum load the truck can carry, in metric tonnes.
+ ;Help text for EDT KMCapacityTonnes
+KMlbl19=Ore loads
+ ;Label for table KMoreLoad
+KMlbl20=Ore grade
+ ;Label for enum KMOreGrade
+KMlbl21=Mine pit
+ ;Label for enum KMMinePit
+KMlbl22=Overview
+ ;Label for the Overview field group
+KMlbl23=The KMHaulTruck table contains the haul trucks in the Karoo fleet.
+ ;Developer documentation for table KMHaulTruck
+KMlbl24=The KMoreLoad table contains the ore loads hauled from each pit.
+ ;Developer documentation for table KMoreLoad
