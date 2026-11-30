@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "appId": "19fda797-0e19-4926-86de-38a78995c714",
+  "appDisplayName": "MB-500 Study",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "0c39ae9a-959b-e192-a2e0-8d961e02015b",
+  "description": "MB-500 exam study app: syllabus, modules, mocks, seminars and labs",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "studyprogress": {
+          "entitySetName": "mbs_studyprogresses",
+          "logicalName": "mbs_studyprogress",
+          "isHidden": false
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+ "modules": {
+  "M01": {
+   "read": [
+    "1-architecture-concepts",
+    "2-x-implementation",
+    "3-comparison-tables",
+    "4-exam-traps"
+   ],
+   "q": {
+    "M01-E01": "easy",
+    "M01-E02": "easy",
+    "M01-E03": "easy",
+    "M01-E04": "easy",
+    "M01-E05": "easy",
+    "M01-E06": "easy",
+    "M01-E07": "easy",
+    "M01-E08": "easy",
+    "M01-E09": "easy",
+    "M01-E10": "easy",
+    "M01-MD01": "medium",
+    "M01-MD02": "medium",
+    "M01-MD03": "medium",
+    "M01-MD04": "medium",
+    "M01-MD05": "medium",
+    "M01-MD06": "medium",
+    "M01-MD07": "medium",
+    "M01-MD08": "medium",
+    "M01-MD09": "medium",
+    "M01-MD10": "medium",
+    "M01-H01": "hard",
+    "M01-H02": "hard",
+    "M01-H03": "hard",
+    "M01-H04": "hard",
+    "M01-H05": "hard",
+    "M01-H06": "hard",
+    "M01-H07": "hard",
+    "M01-H08": "hard",
+    "M01-H09": "hard",
+    "M01-H10": "hard",
+    "M01-N01": "easy",
+    "M01-N02": "easy",
+    "M01-N03": "medium",
+    "M01-N04": "medium",
+    "M01-N05": "medium",
+    "M01-N06": "medium",
+    "M01-N07": "hard",
+    "M01-N08": "hard",
+    "M01-N09": "hard"
+   }
+  },
+  "M02": {
+   "read": [
+    "1-architecture-concepts",
+    "2-code-scripts-and-commands",
+    "3-comparison-tables",
+    "4-exam-traps"
+   ],
+   "q": {
+    "M02-E01": "easy",
+    "M02-E02": "easy",
+    "M02-E03": "easy",
+    "M02-E04": "easy",
+    "M02-E05": "easy",
+    "M02-E06": "easy",
+    "M02-E07": "easy",
+    "M02-E08": "easy",
+    "M02-E09": "easy",
+    "M02-E10": "easy",
+    "M02-MD01": "medium",
+    "M02-MD02": "medium",
+    "M02-MD03": "medium",
+    "M02-MD04": "medium",
+    "M02-MD05": "medium",
+    "M02-MD06": "medium",
+    "M02-MD07": "medium",
+    "M02-MD08": "medium",
+    "M02-MD09": "medium",
+    "M02-MD10": "medium",
+    "M02-H01": "hard",
+    "M02-H02": "hard",
+    "M02-H03": "hard",
+    "M02-H04": "hard",
+    "M02-H05": "hard",
+    "M02-H06": "hard",
+    "M02-H07": "hard",
+    "M02-H08": "hard",
+    "M02-H09": "hard",
+    "M02-H10": "hard"
+   }
+  },
+  "M03": {
+   "read": [
+    "1-architecture-concepts",
+    "2-x-implementation-code-commands-and-configuration",
+    "3-comparison-tables",
+    "4-exam-traps"
+   ],
+   "q": {
+    "M03-E01": "easy",
+    "M03-E02": "easy",
+    "M03-E03": "easy",
+    "M03-E04": "easy",
+    "M03-E05": "easy",
+    "M03-E06": "easy",
+    "M03-E07": "easy",
+    "M03-E08": "easy",
+    "M03-E09": "easy",
+    "M03-E10": "easy",
+    "M03-MD01": "medium",
+    "M03-MD02": "medium",
+    "M03-MD03": "medium",
+    "M03-MD04": "medium",
+    "M03-MD05": "medium",
+    "M03-MD06": "medium",
+    "M03-MD07": "medium",
+    "M03-MD08": "medium",
+    "M03-MD09": "medium",
+    "M03-MD10": "medium",
+    "M03-H01": "hard",
+    "M03-H02": "hard",
+    "M03-H03": "hard",
+    "M03-H04": "hard",
+    "M03-H05": "hard",
+    "M03-H06": "hard",
+    "M03-H07": "hard",
+    "M03-H08": "hard",
+    "M03-H09": "hard",
+    "M03-H10": "hard",
+    "M03-T01": "easy",
+    "M03-T02": "medium",
+    "M03-T03": "medium",
+    "M03-T04": "hard",
+    "M03-T05": "hard"
+   }
+  },
+  "M04": {
+   "read": [
+    "1-architecture-concepts",
+    "2-x-implementation-commands-configuration-and-pipelines",
+    "3-comparison-tables",
+    "4-exam-traps"
+   ],
+   "q": {
+    "M04-E01": "easy",
+    "M04-E02": "easy",
+    "M04-E03": "easy",
+    "M04-E04": "easy",
+    "M04-E05": "easy",
+    "M04-E06": "easy",
+    "M04-E07": "easy",
+    "M04-E08": "easy",
+    "M04-E09": "easy",
+    "M04-E10": "easy",
+    "M04-MD01": "medium",
+    "M04-MD02": "medium",
+    "M04-MD03": "medium",
+    "M04-MD04": "medium",
+    "M04-MD05": "medium",
+    "M04-MD06": "medium",
+    "M04-MD07": "medium",
+    "M04-MD08": "medium",
+    "M04-MD09": "medium",
+    "M04-MD10": "medium",
+    "M04-H01": "hard",
+    "M04-H02": "hard",
+    "M04-H03": "hard",
+    "M04-H04": "hard",
+    "M04-H05": "hard",
+    "M04-H06": "hard",
+    "M04-H07": "hard",
+    "M04-H08": "hard",
+    "M04-H09": "hard",
+    "M04-H10": "hard",
+    "M04-G01": "easy",
+    "M04-G02": "easy",
+    "M04-G03": "medium",
+    "M04-G04": "medium",
+    "M04-G05": "medium",
+    "M04-G06": "hard",
+    "M04-G07": "hard"
+   }
+  }
+ },
+ "mocks": {
+  "D1": {
+   "total": 52,
+   "live": 43,
+   "count": 30,
+   "minutes": 60
+  },
+  "D2": {
+   "total": 59,
+   "live": 43,
+   "count": 30,
+   "minutes": 60
+  }
+ },
+ "decks": {
+  "S1": {
+   "slides": 49,
+   "title": "Seminar 01 · The Terrain",
+   "scope": "D1 · M01–M02"
+  },
+  "S2": {
+   "slides": 99,
+   "title": "Seminar 02 · The Workbench",
+   "scope": "D2 · M03–M04"
+  }
+ }
+}
